@@ -1,0 +1,8 @@
+{
+  "name": "CoilWrap Iris Architect",
+  "description": "An engineering design studio for developing a large-scale Iris folding mechanism for steel coil packaging. Features AI-powered design assistance, concept visualization, and mechanical simulation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
